@@ -16,18 +16,9 @@ const ICONS = {
   node: '🖥️'
 };
 
-/* README 读取失败时的兜底快照（例如用 file:// 直接打开） */
-const FALLBACK = [
-  {
-    title: '小游戏',
-    items: [
-      { name: '我的世界', url: './minecraft/', label: '体素沙盒', desc: 'Three.js 手写的网页版方块世界，可挖方块、放方块、自由探索。' },
-      { name: '中国象棋', url: 'https://listen80.github.io/small-games/examples/chinese_chess/', label: '棋类对战', desc: '采用 Worker 技术的中国象棋，还原传统玩法。' },
-      { name: '五子棋', url: 'https://listen80.github.io/small-games/examples/gomoku/', label: '策略对弈', desc: '简单有趣的五子棋，考验布局能力。' },
-      { name: '扫雷', url: 'https://listen80.github.io/small-games/examples/mine_sweeping/', label: '解谜', desc: '经典扫雷，依据提示排除地雷。' }
-    ]
-  }
-];
+/* README 读取失败时的兜底数据（双击本地文件时生效）
+   由 tools/build-data.js 从 README 生成到 assets/projects-data.js */
+const FALLBACK = window.PROJECTS || [];
 
 /* ---------------- 解析 README ---------------- */
 function parseReadme(md) {

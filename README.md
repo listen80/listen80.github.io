@@ -1,4 +1,5 @@
 # 学无止境
+<!-- 主页由 index.html + assets/ 渲染，本文件的项目列表就是数据源；改完执行 node tools/build-data.js 更新内置快照 -->
 <!-- 1 -->
 ## 轮子
 - [listen-template](https://listen80.github.io/listen-template/) <!-- 9001 -->
