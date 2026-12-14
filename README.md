@@ -47,6 +47,8 @@
 
 <!-- 5 -->
 ## 小游戏
+- [我的世界](https://listen80.github.io/minecraft/) <!-- new -->
+  **网页方块沙盒**：Three.js 手写体素引擎，程序化地形，支持挖方块、放方块与第一人称探索。
 - [中国象棋](https://listen80.github.io/small-games/examples/chinese_chess/)
   **经典中国象棋**：原汁原味还原传统棋类玩法，体验古老智慧对决，采用 Worker 技术，大幅提升游戏流畅度。
 - [国际象棋](https://listen80.github.io/small-games/examples/chess/)
