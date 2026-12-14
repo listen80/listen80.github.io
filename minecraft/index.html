@@ -127,7 +127,15 @@
 </div>
 
 <script type="module">
-import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.158.0/build/three.module.js';
+/* 优先用仓库自带的 three.js（离线可用），失败再退回 CDN */
+const THREE = await (async () => {
+  try {
+    return await import('../src/lib/three.module.js');
+  } catch (err) {
+    console.warn('本地 three.js 加载失败，改用 CDN', err);
+    return import('https://cdn.jsdelivr.net/npm/three@0.158.0/build/three.module.js');
+  }
+})();
 
 /* ============================================================
    1. 世界参数与方块定义
