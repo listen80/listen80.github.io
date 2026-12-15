@@ -48,20 +48,22 @@
 
 <!-- 5 -->
 ## 小游戏
-- [中国象棋](https://listen80.github.io/small-games/examples/chinese_chess/)
+- [中国象棋](https://listen80.github.io/chinese_chess/)
   **经典中国象棋**：原汁原味还原传统棋类玩法，体验古老智慧对决，采用 Worker 技术，大幅提升游戏流畅度。
-- [国际象棋](https://listen80.github.io/small-games/examples/chess/)
+- [国际象棋](https://listen80.github.io/chess/)
   **标准国际象棋**：遵循国际标准规则，带来专业的棋类对战体验。
-- [五子棋](https://listen80.github.io/small-games/examples/gomoku/)
+- [五子棋](https://listen80.github.io/gomoku/)
   **策略五子棋**：简单有趣，考验玩家策略思维和布局能力。
+- [扫雷](https://listen80.github.io/mine_sweeping/)
+  **经典扫雷游戏**：依据提示排除地雷，感受紧张刺激的解谜过程。
+- [我的世界](https://listen80.github.io/minecraft/)
+  **我的世界**：我的世界
 - [坦克大战](https://listen80.github.io/small-games/examples/tank_battle/)
   **经典坦克大战**：操控坦克展开激烈战斗，重温童年经典。
 - [男人下百层](https://listen80.github.io/small-games/examples/man_down/)
   **挑战类跳跃游戏**：控制角色向下跳跃躲避障碍，挑战高分极限。
 - [俄罗斯方块](https://listen80.github.io/small-games/examples/tetris/)
   **经典俄罗斯方块**：考验反应和布局能力，享受拼接方块的乐趣。
-- [扫雷](https://listen80.github.io/small-games/examples/mine_sweeping/)
-  **经典扫雷游戏**：依据提示排除地雷，感受紧张刺激的解谜过程。
 
 <!-- 5 -->
 ## 小工具
