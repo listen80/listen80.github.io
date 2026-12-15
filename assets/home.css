@@ -161,114 +161,6 @@ a { color: inherit; text-decoration: none; }
 .stat strong { font-size: 26px; font-weight: 800; letter-spacing: -.01em; }
 .stat span { font-size: 12.5px; color: var(--text-dim); letter-spacing: .06em; }
 
-/* ---------------- 我的世界 主推卡片 ---------------- */
-.mc-card {
-  display: grid;
-  grid-template-columns: 1fr 260px;
-  gap: 24px;
-  align-items: center;
-  position: relative;
-  overflow: hidden;
-  padding: 34px;
-  border-radius: 22px;
-  border: 1px solid var(--line-strong);
-  background:
-    linear-gradient(120deg, rgba(74, 222, 128, .12), rgba(56, 189, 248, .1) 55%, transparent 80%),
-    var(--bg-soft);
-  box-shadow: var(--shadow);
-  transition: transform .25s cubic-bezier(.2, .7, .3, 1), border-color .25s;
-}
-
-.mc-card:hover { transform: translateY(-4px); border-color: var(--accent); }
-
-.mc-grid {
-  position: absolute;
-  inset: 0;
-  background-image:
-    linear-gradient(var(--line) 1px, transparent 1px),
-    linear-gradient(90deg, var(--line) 1px, transparent 1px);
-  background-size: 28px 28px;
-  opacity: .5;
-  mask-image: radial-gradient(120% 120% at 80% 0%, #000 30%, transparent 75%);
-  pointer-events: none;
-}
-
-.mc-body { position: relative; }
-.badge-new {
-  display: inline-block;
-  padding: 3px 9px;
-  border-radius: 6px;
-  background: var(--accent);
-  color: #06220f;
-  font: 800 11px/1.6 ui-monospace, monospace;
-  letter-spacing: .12em;
-}
-
-.mc-body h2 {
-  margin: 14px 0 10px;
-  font-size: clamp(21px, 3vw, 28px);
-  letter-spacing: -.01em;
-}
-
-.mc-body p { margin: 0; color: var(--text-dim); max-width: 52ch; }
-
-.mc-points {
-  margin: 16px 0 0;
-  padding: 0;
-  list-style: none;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-}
-.mc-points li {
-  font-size: 12.5px;
-  padding: 5px 10px;
-  border-radius: 8px;
-  border: 1px solid var(--line);
-  background: var(--card);
-  color: var(--text-dim);
-}
-
-.mc-cta {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  margin-top: 22px;
-  font-weight: 700;
-  color: var(--accent);
-}
-.mc-cta i { font-style: normal; transition: transform .2s; }
-.mc-card:hover .mc-cta i { transform: translateX(5px); }
-
-/* 纯 CSS 等距方块 */
-.mc-visual { position: relative; height: 190px; display: grid; place-items: center; }
-.voxel {
-  width: 96px;
-  height: 96px;
-  position: relative;
-  transform: rotateX(-24deg) rotateY(38deg);
-  transform-style: preserve-3d;
-}
-.voxel i {
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(140deg, #4ade80, #16a34a);
-  border: 1px solid rgba(0, 0, 0, .25);
-  opacity: .92;
-  animation: float 5s ease-in-out infinite;
-}
-.voxel i:nth-child(1) { transform: translateZ(48px); }
-.voxel i:nth-child(2) { transform: rotateY(90deg) translateZ(48px); filter: brightness(.85); }
-.voxel i:nth-child(3) { transform: rotateY(180deg) translateZ(48px); filter: brightness(.78); }
-.voxel i:nth-child(4) { transform: rotateY(-90deg) translateZ(48px); filter: brightness(.82); }
-.voxel i:nth-child(5) { transform: rotateX(90deg) translateZ(48px); filter: brightness(1.12); }
-.voxel i:nth-child(6) { transform: rotateX(-90deg) translateZ(48px); filter: brightness(.62); }
-
-@keyframes float {
-  0%, 100% { translate: 0 0; }
-  50% { translate: 0 -6px; }
-}
-
 /* ---------------- 工具条 ---------------- */
 .toolbar-wrap { position: sticky; top: 62px; z-index: 15; padding: 18px 0 10px; background: linear-gradient(var(--bg) 70%, transparent); }
 .toolbar { display: flex; flex-direction: column; gap: 12px; }
@@ -408,15 +300,6 @@ a { color: inherit; text-decoration: none; }
 @media (max-width: 760px) {
   .hero { padding: 54px 0 34px; }
   .stats { gap: 24px; }
-  .mc-card { grid-template-columns: 1fr; padding: 24px; }
-  .mc-visual { height: 140px; }
-  .voxel { width: 74px; height: 74px; }
-  .voxel i:nth-child(1) { transform: translateZ(37px); }
-  .voxel i:nth-child(2) { transform: rotateY(90deg) translateZ(37px); }
-  .voxel i:nth-child(3) { transform: rotateY(180deg) translateZ(37px); }
-  .voxel i:nth-child(4) { transform: rotateY(-90deg) translateZ(37px); }
-  .voxel i:nth-child(5) { transform: rotateX(90deg) translateZ(37px); }
-  .voxel i:nth-child(6) { transform: rotateX(-90deg) translateZ(37px); }
   .grid { grid-template-columns: 1fr; }
   .topnav a { display: none; }
   .topnav a:last-of-type { display: inline-block; }
