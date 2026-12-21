@@ -40,8 +40,8 @@
   **毕业作品演示**：图标线路选择动画，纯静态原生 JS 页面。
 - [webssh](https://listen80.github.io/webssh/)
   **Web SSH**：通过网页发起 SSH 连接。
-- [年会抽奖](https://github.com/listen80/pokers-lottery)
-  **Node 全栈抽奖**：Vue 客户端 + Node/WebSocket 服务端，配合 xlsx 名单与奖品数据。
+- [年会抽奖](https://listen80.github.io/pokers-lottery/)
+  **Node 全栈抽奖**：Vue 客户端 + Node/WebSocket 服务端，配合 xlsx 名单与奖品数据；Pages 为项目介绍页，完整功能需本地起后端。
 
 <!-- 4 -->
 ## 小游戏
