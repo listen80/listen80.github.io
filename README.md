@@ -23,8 +23,6 @@
 ## 辅助
 - [my-chrome-tools](https://listen80.github.io/my-chrome-tools/)
   **Chrome 多功能插件**：支持 Json 格式化、cookie 展示及搜索功能增强，提升浏览器使用效率。
-- [ArriveFile](https://listen80.github.io/ArriveFile/)
-  **Sublime 文件定位插件**：快速定位并打开文件，大幅提高文件查找效率。
 - [compressed-string-loader](http://listen80.github.io/compressed-string-loader/)
   **Webpack 加载器插件**：压缩字符串资源，有效减少文件体积。
 - [webpack-uploadfiles-plugin](http://listen80.github.io/webpack-uploadfiles-plugin/)
@@ -43,8 +41,6 @@
 ## node
 - [webssh](https://listen80.github.io/webssh/)
   **Web SSH 项目**：通过网页实现 SSH 连接功能。
-- [pokers-lottery](https://listen80.github.io/pokers-lottery/)
-  **扑克抽奖项目**：基于扑克元素实现抽奖功能。
 
 <!-- 5 -->
 ## 小游戏
