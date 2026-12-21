@@ -16,10 +16,12 @@
   **Vue 大数据树组件**：面向海量数据场景优化的树组件，保障渲染性能。
 - [two-way-binding](https://listen80.github.io/two-way-binding/) <!-- 9007 done -->
   **双向绑定框架**：手写实现 Vue 式双向绑定，便于理解核心原理。
-- [JSX 魔塔](https://listen80.github.io/jsx-game-canvas/) <!-- 9008 -->
-  **Canvas 魔塔**：自研 JSX-on-Canvas 渲染器实现的网页版魔塔，地图、道具与商店由静态数据驱动。
+- [JSX 魔塔](https://listen80.github.io/jsx-game-canvas/public/) <!-- 9008 -->
+  **Canvas 魔塔**：基于自研 JSX-on-Canvas 引擎的网页版魔塔，地图、道具与商店由静态数据驱动。
 - [Canvas 游戏引擎](https://listen80.github.io/small-canvas-game-engine/)
   **轻量 Canvas 2D 引擎**：自研节点场景树、图元、输入/音频/碰撞/对象池，ESM 单文件发布，小游戏经 importmap 接入。
+- [JSX Canvas 引擎](https://listen80.github.io/jsx-canvas-engine/)
+  **JSX-on-Canvas 框架**：vnode 描述树 + 每帧 diff，Canvas 2D 绘制、命中冒泡事件、资源/音频/粒子/光照，ESM 单文件发布，魔塔等游戏经 importmap 接入。
 
 <!-- 2 -->
 ## 辅助
