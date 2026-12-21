@@ -7,8 +7,7 @@ const ICONS = {
   辅助: '🛠️',
   小游戏: '🎮',
   小工具: '🔧',
-  demo: '🧪',
-  node: '🖥️'
+  demo: '🧪'
 };
 
 export function escapeHtml(str = '') {

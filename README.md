@@ -38,15 +38,12 @@
   **个人简介项目**：用于展示个人信息、经历和技能等内容。
 - [function-line](https://listen80.github.io/function-line/)
   **功能线路项目**：具体功能依实际开发而定。
-
-<!-- 4 -->
-## node
 - [webssh](https://listen80.github.io/webssh/)
   **Web SSH 项目**：通过网页实现 SSH 连接功能。
 - [年会抽奖](https://github.com/listen80/pokers-lottery)
   **Node 全栈抽奖**：Vue 客户端 + Node/WebSocket 服务端，配合 xlsx 名单与奖品数据，用于年会抽奖场景。
 
-<!-- 5 -->
+<!-- 4 -->
 ## 小游戏
 - [中国象棋](https://listen80.github.io/chinese_chess_worker/)
   **经典中国象棋**：原汁原味还原传统棋类玩法，体验古老智慧对决，采用 Worker 技术，大幅提升游戏流畅度。
