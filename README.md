@@ -29,6 +29,8 @@
   **Webpack 自动上传插件**：构建完成后自动将文件上传至指定服务器。
 - [小工具集合](https://listen80.github.io/small-tools/)
   **前端小工具**：Markdown 预览、HTML 转 Markdown、简繁转换、状态码 / ASCII 查询、贷款计算、二维码生成、图片转 Base64。
+- [ArriveFile](https://listen80.github.io/ArriveFile/)
+  **Sublime 编辑器插件**：在 Sublime Text 中快速打开文件所在文件夹、复制文件名，提升文件操作效率。
 
 <!-- 3 -->
 ## demo
@@ -41,6 +43,8 @@
 ## node
 - [webssh](https://listen80.github.io/webssh/)
   **Web SSH 项目**：通过网页实现 SSH 连接功能。
+- [年会抽奖](https://github.com/listen80/pokers-lottery)
+  **Node 全栈抽奖**：Vue 客户端 + Node/WebSocket 服务端，配合 xlsx 名单与奖品数据，用于年会抽奖场景。
 
 <!-- 5 -->
 ## 小游戏
@@ -60,3 +64,5 @@
   **挑战类跳跃游戏**：控制角色向下跳跃躲避障碍，挑战高分极限。
 - [俄罗斯方块](https://listen80.github.io/small-games/examples/tetris/)
   **经典俄罗斯方块**：考验反应和布局能力，享受拼接方块的乐趣。
+- [超级马力欧复刻](https://github.com/listen80/mario)
+  **横版平台跳跃**：基于 melonjs 20 与 ES Module 复刻经典马力欧，含 12 关、敌人道具、音效与选关菜单。
