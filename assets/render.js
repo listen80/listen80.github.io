@@ -7,7 +7,7 @@ const ICONS = {
   辅助: '🛠️',
   小游戏: '🎮',
   小工具: '🔧',
-  demo: '🧪'
+  演示: '🧪'
 };
 
 export function escapeHtml(str = '') {
@@ -88,32 +88,16 @@ export function renderList(listEl, emptyEl, groups, filter) {
 }
 
 /**
- * 渲染分类筛选 chips。
+ * 渲染分类筛选 chips（名称后附条目数）。
  * @param {HTMLElement} chipsEl
  * @param {Array} groups
  * @param {string} active 当前选中的分类
  */
 export function renderChips(chipsEl, groups, active) {
-  const all = `<button class="chip" type="button" data-group="all" aria-pressed="${String(active === 'all')}">全部</button>`;
+  const total = groups.reduce((n, g) => n + g.items.length, 0);
+  const all = `<button class="chip" type="button" data-group="all" aria-pressed="${String(active === 'all')}">全部<span class="chip-count">${total}</span></button>`;
   const rest = groups.map(g =>
-    `<button class="chip" type="button" data-group="${escapeAttr(g.title)}" aria-pressed="${String(active === g.title)}">${escapeHtml(g.title)}</button>`
+    `<button class="chip" type="button" data-group="${escapeAttr(g.title)}" aria-pressed="${String(active === g.title)}">${escapeHtml(g.title)}<span class="chip-count">${g.items.length}</span></button>`
   ).join('');
   chipsEl.innerHTML = all + rest;
-}
-
-/**
- * 更新 Hero 统计数字。
- * @param {HTMLElement} projectsEl
- * @param {HTMLElement} groupsEl
- * @param {HTMLElement} gamesEl
- * @param {Array} groups
- */
-export function updateStats(projectsEl, groupsEl, gamesEl, groups) {
-  const projects = groups.reduce((n, g) => n + g.items.length, 0);
-  const games = groups.find(g => g.title.includes('游戏'));
-  const gameCount = games ? games.items.length : 0;
-  projectsEl.textContent = projects;
-  groupsEl.textContent = groups.length;
-  gamesEl.textContent = gameCount;
-  return { projects, groups: groups.length, games: gameCount };
 }

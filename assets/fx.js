@@ -64,24 +64,3 @@ export function observeEntrance(root) {
     io.observe(el);
   });
 }
-
-/**
- * 数字从 0 滚动到目标值（缓出）。
- * @param {HTMLElement} el
- * @param {number} target
- */
-export function countUp(el, target) {
-  const end = Number(target) || 0;
-  if (!el) return;
-  if (reduceMotion) { el.textContent = end; return; }
-
-  const duration = 720;
-  const start = performance.now();
-  const tick = now => {
-    const p = Math.min(1, (now - start) / duration);
-    const eased = 1 - Math.pow(1 - p, 3);
-    el.textContent = Math.round(end * eased);
-    if (p < 1) requestAnimationFrame(tick);
-  };
-  requestAnimationFrame(tick);
-}

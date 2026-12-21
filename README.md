@@ -3,63 +3,63 @@
 <!-- 1 -->
 ## 轮子
 - [listen-template](https://listen80.github.io/listen-template/) <!-- 9001 -->
-  **HTML 模板引擎工具**：简化 HTML 代码编写过程，高效生成 HTML 页面。
+  **HTML 模板引擎**：简化 HTML 模板编写，快速生成结构化页面。
 - [code-view](https://listen80.github.io/code-view/) <!-- 9002 -->
-  **代码高亮工具**：支持多种编程语言代码高亮显示，助力代码阅读与审查。
+  **代码高亮查看器**：支持多种编程语言语法高亮，方便代码阅读与审查。
 - [myQuery](https://listen80.github.io/myQuery/) <!-- 9003 -->
-  **JavaScript 库**：封装常用 JavaScript 操作，显著提升开发效率。
+  **原生 JS 工具库**：封装常用 DOM 与工具方法，提升前端开发效率。
 - [myQueryUI](https://listen80.github.io/myQuery-ui/) <!-- 9004 -->
-  **JavaScript 库 UI 组件**：基于 myQuery 库开发，提供丰富多样的界面组件。
+  **UI 组件库**：基于 myQuery 封装的界面组件集合。
 - [react-easyx](https://listen80.github.io/react-easyx/) <!-- 9005 -->
-  **React 扩展工具**：为 React 开发注入便捷功能，全方位增强开发体验。
+  **React 扩展工具**：为 React 开发注入便捷能力，增强开发体验。
 - [vue-large-data-tree](https://listen80.github.io/vue-large-data-tree/) <!-- 9006 -->
-  **Vue 大数据树组件**：专为处理大量数据设计，有效优化大数据量下的性能表现。
+  **Vue 大数据树组件**：面向海量数据场景优化的树组件，保障渲染性能。
 - [two-way-binding](https://listen80.github.io/two-way-binding/) <!-- 9007 done -->
-  **Vue 双向绑定框架**：自定义实现双向绑定功能，助力深入理解 Vue 核心原理。
-- [jsx-game-mota](https://listen80.github.io/jsx-game-canvas/) <!-- 9008 -->
-  **JSX 游戏 - 勇者斗恶龙**：采用 JSX 技术开发，带来沉浸式的勇者斗恶龙风格游戏体验。
+  **双向绑定框架**：手写实现 Vue 式双向绑定，便于理解核心原理。
+- [JSX 魔塔](https://listen80.github.io/jsx-game-canvas/) <!-- 9008 -->
+  **Canvas 魔塔**：自研 JSX-on-Canvas 渲染器实现的网页版魔塔，地图、道具与商店由静态数据驱动。
 
 <!-- 2 -->
 ## 辅助
 - [my-chrome-tools](https://listen80.github.io/my-chrome-tools/)
-  **Chrome 多功能插件**：支持 Json 格式化、cookie 展示及搜索功能增强，提升浏览器使用效率。
+  **Chrome 辅助插件**：JSON 格式化、Cookie 查看与页面搜索增强。
 - [compressed-string-loader](https://listen80.github.io/compressed-string-loader/)
-  **Webpack 加载器插件**：压缩字符串资源，有效减少文件体积。
+  **Webpack 加载器**：压缩字符串资源，减小打包体积。
 - [webpack-uploadfiles-plugin](https://listen80.github.io/webpack-uploadfiles-plugin/)
-  **Webpack 自动上传插件**：构建完成后自动将文件上传至指定服务器。
+  **Webpack 上传插件**：构建完成后自动上传产物到指定服务器。
 - [小工具集合](https://listen80.github.io/small-tools/)
-  **前端小工具**：Markdown 预览、HTML 转 Markdown、简繁转换、状态码 / ASCII 查询、贷款计算、二维码生成、图片转 Base64。
+  **前端实用工具集**：文本处理、编码转换、生成器、实用计算与开发辅助等在线小工具。
 - [ArriveFile](https://listen80.github.io/ArriveFile/)
-  **Sublime 编辑器插件**：在 Sublime Text 中快速打开文件所在文件夹、复制文件名，提升文件操作效率。
+  **Sublime 编辑器插件**：在 Sublime Text 中快速打开所在文件夹、复制文件名。
 
 <!-- 3 -->
-## demo
+## 演示
 - [personal-introduction](https://listen80.github.io/personal-introduction/)
-  **个人简介项目**：用于展示个人信息、经历和技能等内容。
+  **新人介绍页**：个人信息与经历展示的简历式页面。
 - [function-line](https://listen80.github.io/function-line/)
-  **功能线路项目**：具体功能依实际开发而定。
+  **毕业作品演示**：图标线路选择动画，纯静态原生 JS 页面。
 - [webssh](https://listen80.github.io/webssh/)
-  **Web SSH 项目**：通过网页实现 SSH 连接功能。
+  **Web SSH**：通过网页发起 SSH 连接。
 - [年会抽奖](https://github.com/listen80/pokers-lottery)
-  **Node 全栈抽奖**：Vue 客户端 + Node/WebSocket 服务端，配合 xlsx 名单与奖品数据，用于年会抽奖场景。
+  **Node 全栈抽奖**：Vue 客户端 + Node/WebSocket 服务端，配合 xlsx 名单与奖品数据。
 
 <!-- 4 -->
 ## 小游戏
 - [中国象棋](https://listen80.github.io/chinese_chess_worker/)
-  **经典中国象棋**：原汁原味还原传统棋类玩法，体验古老智慧对决，采用 Worker 技术，大幅提升游戏流畅度。
+  **经典中国象棋**：还原传统棋类玩法，Worker 计算优化对局流畅度。
 - [国际象棋](https://listen80.github.io/chess/)
-  **标准国际象棋**：遵循国际标准规则，带来专业的棋类对战体验。
+  **标准国际象棋**：遵循国际规则的双人对弈。
 - [五子棋](https://listen80.github.io/gomoku/)
-  **策略五子棋**：简单有趣，考验玩家策略思维和布局能力。
+  **策略五子棋**：考验布局思路与策略思维。
 - [扫雷](https://listen80.github.io/mine_sweeping/)
-  **经典扫雷游戏**：依据提示排除地雷，感受紧张刺激的解谜过程。
+  **经典扫雷**：根据提示排除地雷的解谜游戏。
 - [我的世界](https://listen80.github.io/minecraft/)
-  **我的世界**：我的世界
+  **Three.js 体素沙盒**：手写体素引擎，程序化地形、群系、昼夜循环与自由漫游。
 - [坦克大战](https://listen80.github.io/small-games/examples/tank_battle/)
-  **经典坦克大战**：操控坦克展开激烈战斗，重温童年经典。
+  **经典坦克大战**：操控坦克闯关，重温童年街机。
 - [男人下百层](https://listen80.github.io/small-games/examples/man_down/)
-  **挑战类跳跃游戏**：控制角色向下跳跃躲避障碍，挑战高分极限。
+  **向下跳跃挑战**：操控角色不断下落躲避障碍、冲击高分。
 - [俄罗斯方块](https://listen80.github.io/small-games/examples/tetris/)
-  **经典俄罗斯方块**：考验反应和布局能力，享受拼接方块的乐趣。
+  **经典俄罗斯方块**：堆叠方块消除，考验反应与布局。
 - [超级马力欧复刻](https://github.com/listen80/mario)
-  **横版平台跳跃**：基于 melonjs 20 与 ES Module 复刻经典马力欧，含 12 关、敌人道具、音效与选关菜单。
+  **横版平台跳跃**：melonjs 20 + ES Module 复刻马力欧，含 12 关、敌人道具、音效与选关菜单。

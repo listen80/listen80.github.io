@@ -4,19 +4,16 @@
    =========================================================== */
 
 import { loadProjects } from './data.js';
-import { renderList, renderChips, updateStats } from './render.js';
+import { renderList, renderChips } from './render.js';
 import { bindSearch } from './search.js';
 import { initTheme } from './theme.js';
-import { initProgressBar, bindSpotlight, observeEntrance, countUp } from './fx.js';
+import { initProgressBar, bindSpotlight, observeEntrance } from './fx.js';
 
 const el = {
   list: document.getElementById('list'),
   chips: document.getElementById('chips'),
   search: document.getElementById('search'),
   empty: document.getElementById('empty'),
-  statProjects: document.getElementById('statProjects'),
-  statGroups: document.getElementById('statGroups'),
-  statGames: document.getElementById('statGames'),
   themeBtn: document.getElementById('themeBtn'),
   progress: document.getElementById('progress')
 };
@@ -32,10 +29,6 @@ function render() {
 function boot(data) {
   groups = data;
   renderChips(el.chips, groups, filter.group);
-  const counts = updateStats(el.statProjects, el.statGroups, el.statGames, groups);
-  countUp(el.statProjects, counts.projects);
-  countUp(el.statGroups, counts.groups);
-  countUp(el.statGames, counts.games);
   render();
 }
 
