@@ -27,6 +27,8 @@
   **Webpack 加载器插件**：压缩字符串资源，有效减少文件体积。
 - [webpack-uploadfiles-plugin](https://listen80.github.io/webpack-uploadfiles-plugin/)
   **Webpack 自动上传插件**：构建完成后自动将文件上传至指定服务器。
+- [小工具集合](https://listen80.github.io/small-tools/)
+  **前端小工具**：Markdown 预览、HTML 转 Markdown、简繁转换、状态码 / ASCII 查询、贷款计算、二维码生成、图片转 Base64。
 
 <!-- 3 -->
 ## demo
@@ -60,22 +62,3 @@
   **挑战类跳跃游戏**：控制角色向下跳跃躲避障碍，挑战高分极限。
 - [俄罗斯方块](https://listen80.github.io/small-games/examples/tetris/)
   **经典俄罗斯方块**：考验反应和布局能力，享受拼接方块的乐趣。
-
-<!-- 5 -->
-## 小工具
-- [MD预览](https://listen80.github.io/small-tools/examples/markdown)
-  **Markdown 预览工具**：实时预览 Markdown 格式文本排版效果。
-- [html2md](https://listen80.github.io/small-tools/examples/html)
-  **html2md**：HTML 转 Markdown 工具，可将 HTML 代码转换为 Markdown 格式文本，方便内容格式转换。
-- [简繁转换](https://listen80.github.io/small-tools/examples/simple_trandition)
-  **中文简繁转换工具**：实现简体与繁体相互转换，满足不同场景需求。
-- [HTTP Status](https://listen80.github.io/small-tools/examples/http_code.html)
-  **HTTP 状态码查询工具**：方便开发人员快速查询状态码含义。
-- [ASCII码](https://listen80.github.io/small-tools/examples/ascii_code.html)
-  **ASCII 码查询转换工具**：助力开发人员高效处理字符编码。
-- [贷款计算](https://listen80.github.io/small-tools/examples/loan.html)
-  **贷款计算工具**：根据输入参数精准计算贷款相关信息。
-- [二维码生成](https://listen80.github.io/small-tools/examples/qrcode.html)
-  **二维码生成器**：根据输入内容快速生成二维码，便于信息分享。
-- [图转base64](https://listen80.github.io/small-tools/examples/base64.html)
-  **图片转 base64 工具**：轻松将图片转换为 base64 编码，方便网页使用。
