@@ -23,9 +23,9 @@
 ## 辅助
 - [my-chrome-tools](https://listen80.github.io/my-chrome-tools/)
   **Chrome 多功能插件**：支持 Json 格式化、cookie 展示及搜索功能增强，提升浏览器使用效率。
-- [compressed-string-loader](http://listen80.github.io/compressed-string-loader/)
+- [compressed-string-loader](https://listen80.github.io/compressed-string-loader/)
   **Webpack 加载器插件**：压缩字符串资源，有效减少文件体积。
-- [webpack-uploadfiles-plugin](http://listen80.github.io/webpack-uploadfiles-plugin/)
+- [webpack-uploadfiles-plugin](https://listen80.github.io/webpack-uploadfiles-plugin/)
   **Webpack 自动上传插件**：构建完成后自动将文件上传至指定服务器。
 
 <!-- 3 -->
