@@ -61,5 +61,5 @@
   **向下跳跃挑战**：操控角色不断下落躲避障碍、冲击高分。
 - [俄罗斯方块](https://listen80.github.io/small-games/examples/tetris/)
   **经典俄罗斯方块**：堆叠方块消除，考验反应与布局。
-- [超级马力欧复刻](https://github.com/listen80/mario)
+- [超级马力欧复刻](https://listen80.github.io/mario/)
   **横版平台跳跃**：melonjs 20 + ES Module 复刻马力欧，含 12 关、敌人道具、音效与选关菜单。
