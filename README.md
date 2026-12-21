@@ -55,11 +55,11 @@
   **经典扫雷**：根据提示排除地雷的解谜游戏。
 - [我的世界](https://listen80.github.io/minecraft/)
   **Three.js 体素沙盒**：手写体素引擎，程序化地形、群系、昼夜循环与自由漫游。
-- [坦克大战](https://listen80.github.io/small-games/examples/tank_battle/)
+- [坦克大战](https://listen80.github.io/tank_battle/)
   **经典坦克大战**：操控坦克闯关，重温童年街机。
-- [男人下百层](https://listen80.github.io/small-games/examples/man_down/)
+- [男人下百层](https://listen80.github.io/man_down/)
   **向下跳跃挑战**：操控角色不断下落躲避障碍、冲击高分。
-- [俄罗斯方块](https://listen80.github.io/small-games/examples/tetris/)
+- [俄罗斯方块](https://listen80.github.io/tetris/)
   **经典俄罗斯方块**：堆叠方块消除，考验反应与布局。
 - [超级马力欧复刻](https://listen80.github.io/mario/)
   **横版平台跳跃**：melonjs 20 + ES Module 复刻马力欧，含 12 关、敌人道具、音效与选关菜单。
