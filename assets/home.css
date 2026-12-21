@@ -58,9 +58,44 @@ body::before {
   filter: blur(10px);
   pointer-events: none;
   z-index: 0;
+  animation: aurora 16s ease-in-out infinite alternate;
+}
+
+@keyframes aurora {
+  from { transform: translate3d(-3%, 0, 0) scale(1); }
+  to   { transform: translate3d(3%, 4%, 0) scale(1.08); }
+}
+
+/* 背景网格 */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(var(--line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--line) 1px, transparent 1px);
+  background-size: 44px 44px;
+  mask-image: radial-gradient(ellipse 90% 62% at 50% 0%, #000 28%, transparent 76%);
+  -webkit-mask-image: radial-gradient(ellipse 90% 62% at 50% 0%, #000 28%, transparent 76%);
+  opacity: .32;
 }
 
 html[data-theme="light"] body::before { opacity: .55; }
+html[data-theme="light"] body::after { opacity: .22; }
+
+/* 顶部阅读进度条 */
+.progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 2px;
+  width: 0;
+  z-index: 30;
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+  box-shadow: 0 0 10px rgba(74, 222, 128, .6);
+}
 
 .wrap {
   width: min(100% - 40px, var(--wrap));
@@ -149,6 +184,19 @@ a { color: inherit; text-decoration: none; }
   font-weight: 800;
 }
 
+.hero h1 .grad {
+  background: linear-gradient(120deg, var(--accent), var(--accent-2), var(--accent));
+  background-size: 220% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: sheen 7s linear infinite;
+}
+
+@keyframes sheen {
+  to { background-position: 220% center; }
+}
+
 .hero-sub {
   margin: 20px 0 0;
   max-width: 46ch;
@@ -204,9 +252,10 @@ a { color: inherit; text-decoration: none; }
 .chip:hover { color: var(--text); border-color: var(--line-strong); }
 .chip[aria-pressed="true"] {
   color: #06220f;
-  background: var(--accent);
-  border-color: var(--accent);
+  background: linear-gradient(120deg, var(--accent), var(--accent-2));
+  border-color: transparent;
   font-weight: 700;
+  box-shadow: 0 6px 18px -8px var(--accent);
 }
 
 /* ---------------- 项目列表 ---------------- */
@@ -218,7 +267,12 @@ a { color: inherit; text-decoration: none; }
   gap: 10px;
   margin-bottom: 16px;
   scroll-margin-top: 150px;
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity .5s ease, transform .5s cubic-bezier(.2,.7,.3,1);
 }
+
+.group-head.in { opacity: 1; transform: none; }
 .group-head h2 { margin: 0; font-size: 19px; letter-spacing: -.01em; }
 .group-head .icon { font-size: 18px; }
 .group-head .count {
@@ -236,6 +290,8 @@ a { color: inherit; text-decoration: none; }
 }
 
 .card {
+  position: relative;
+  overflow: hidden;
   display: flex;
   flex-direction: column;
   gap: 8px;
@@ -243,14 +299,31 @@ a { color: inherit; text-decoration: none; }
   border-radius: var(--radius);
   border: 1px solid var(--line);
   background: var(--card);
-  transition: transform .2s cubic-bezier(.2, .7, .3, 1), border-color .2s, background .2s, box-shadow .2s;
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity .5s ease, transform .2s cubic-bezier(.2, .7, .3, 1), border-color .2s, background .2s, box-shadow .2s;
 }
+
+/* 鼠标跟随聚光 */
+.card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(260px circle at var(--mx, 50%) var(--my, 50%), rgba(74, 222, 128, .13), transparent 62%);
+  opacity: 0;
+  transition: opacity .25s ease;
+  pointer-events: none;
+}
+
+.card.in { opacity: 1; transform: none; }
+
 .card:hover {
   transform: translateY(-3px);
   border-color: var(--line-strong);
   background: var(--card-hover);
-  box-shadow: var(--shadow);
+  box-shadow: var(--shadow), 0 0 0 1px rgba(74, 222, 128, .12);
 }
+.card:hover::before { opacity: 1; }
 .card:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
 .card-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }

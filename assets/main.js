@@ -7,6 +7,7 @@ import { loadProjects } from './data.js';
 import { renderList, renderChips, updateStats } from './render.js';
 import { bindSearch } from './search.js';
 import { initTheme } from './theme.js';
+import { initProgressBar, bindSpotlight, observeEntrance, countUp } from './fx.js';
 
 const el = {
   list: document.getElementById('list'),
@@ -16,7 +17,8 @@ const el = {
   statProjects: document.getElementById('statProjects'),
   statGroups: document.getElementById('statGroups'),
   statGames: document.getElementById('statGames'),
-  themeBtn: document.getElementById('themeBtn')
+  themeBtn: document.getElementById('themeBtn'),
+  progress: document.getElementById('progress')
 };
 
 const filter = { keyword: '', group: 'all' };
@@ -24,16 +26,22 @@ let groups = [];
 
 function render() {
   renderList(el.list, el.empty, groups, filter);
+  observeEntrance(el.list);
 }
 
 function boot(data) {
   groups = data;
   renderChips(el.chips, groups, filter.group);
-  updateStats(el.statProjects, el.statGroups, el.statGames, groups);
+  const counts = updateStats(el.statProjects, el.statGroups, el.statGames, groups);
+  countUp(el.statProjects, counts.projects);
+  countUp(el.statGroups, counts.groups);
+  countUp(el.statGames, counts.games);
   render();
 }
 
 initTheme(el.themeBtn);
+initProgressBar(el.progress);
+bindSpotlight(el.list);
 bindSearch({ searchEl: el.search, chipsEl: el.chips, filter, onChange: render });
 
 loadProjects()

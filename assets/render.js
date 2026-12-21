@@ -112,7 +112,9 @@ export function renderChips(chipsEl, groups, active) {
 export function updateStats(projectsEl, groupsEl, gamesEl, groups) {
   const projects = groups.reduce((n, g) => n + g.items.length, 0);
   const games = groups.find(g => g.title.includes('游戏'));
+  const gameCount = games ? games.items.length : 0;
   projectsEl.textContent = projects;
   groupsEl.textContent = groups.length;
-  gamesEl.textContent = games ? games.items.length : '0';
+  gamesEl.textContent = gameCount;
+  return { projects, groups: groups.length, games: gameCount };
 }
