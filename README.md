@@ -19,20 +19,18 @@
 - [JSX 魔塔](https://listen80.github.io/jsx-game-canvas/) <!-- 9008 -->
   **Canvas 魔塔**：基于自研 JSX-on-Canvas 引擎的网页版魔塔，地图、道具与商店由静态数据驱动。
 - [Canvas 游戏引擎](https://listen80.github.io/small-canvas-game-engine/)
-  **轻量 Canvas 2D 引擎**：自研节点场景树、图元、输入/音频/碰撞/对象池，ESM 单文件发布，小游戏经 importmap 接入。
+  **轻量 Canvas 2D 引擎**：自研节点场景树、图元、输入/音频/碰撞/对象池，ESM 单文件发布，游戏经 importmap 接入。
 - [JSX Canvas 引擎](https://listen80.github.io/jsx-canvas-engine/)
   **JSX-on-Canvas 框架**：vnode 描述树 + 每帧 diff，Canvas 2D 绘制、命中冒泡事件、资源/音频/粒子/光照，ESM 单文件发布，魔塔等游戏经 importmap 接入。
 
 <!-- 2 -->
-## 辅助
+## 插件
 - [my-chrome-tools](https://listen80.github.io/my-chrome-tools/)
   **Chrome 辅助插件**：JSON 格式化、Cookie 查看与页面搜索增强。
 - [compressed-string-loader](https://listen80.github.io/compressed-string-loader/)
   **Webpack 加载器**：压缩字符串资源，减小打包体积。
 - [webpack-uploadfiles-plugin](https://listen80.github.io/webpack-uploadfiles-plugin/)
   **Webpack 上传插件**：构建完成后自动上传产物到指定服务器。
-- [小工具集合](https://listen80.github.io/small-tools/)
-  **前端实用工具集**：文本处理、编码转换、生成器、实用计算与开发辅助等在线小工具。
 - [ArriveFile](https://listen80.github.io/ArriveFile/)
   **Sublime 编辑器插件**：在 Sublime Text 中快速打开所在文件夹、复制文件名。
 
@@ -48,7 +46,7 @@
   **Node 全栈抽奖**：Vue 客户端 + Node/WebSocket 服务端，配合 xlsx 名单与奖品数据；Pages 为项目介绍页，完整功能需本地起后端。
 
 <!-- 4 -->
-## 小游戏
+## 游戏
 - [中国象棋](https://listen80.github.io/chinese_chess_worker/)
   **经典中国象棋**：还原传统棋类玩法，Worker 计算优化对局流畅度。
 - [国际象棋](https://listen80.github.io/chess/)
@@ -67,3 +65,8 @@
   **经典俄罗斯方块**：堆叠方块消除，考验反应与布局。
 - [超级马力欧复刻](https://listen80.github.io/mario/)
   **横版平台跳跃**：melonjs 20 + ES Module 复刻马力欧，含 12 关、敌人道具、音效与选关菜单。
+
+<!-- 5 -->
+## 工具小游戏
+- [小工具集合](https://listen80.github.io/small-tools/)
+  **前端实用工具集**：文本处理、编码转换、生成器、实用计算与开发辅助等在线小工具。
