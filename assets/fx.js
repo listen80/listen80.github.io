@@ -1,9 +1,7 @@
 /* ===========================================================
    fx.js — 页面动效与交互反馈（ES module）
-   滚动进度条 / 卡片鼠标聚光 / 入场交错动画 / 数字滚动
+   滚动进度条 / 卡片鼠标聚光
    =========================================================== */
-
-const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 /**
  * 顶部阅读进度条，随页面滚动更新宽度。
@@ -36,31 +34,11 @@ export function bindSpotlight(root) {
 }
 
 /**
- * 入场交错：元素进入视口后加 .in 淡入上移；同屏卡片按索引错峰。
- * 无障碍：系统开启减弱动效时直接全部显示。
+ * 入场展示：当前策略为直接全部显示，不做滚动到视口再淡入的交错动画。
+ * 保留空函数以兼容 main.js 的调用；如需恢复入场动画，在此接回 IntersectionObserver 即可。
  * @param {HTMLElement} root
  */
 export function observeEntrance(root) {
   if (!root) return;
-  const items = root.querySelectorAll('.card, .group-head');
-
-  if (reduceMotion) {
-    items.forEach(el => el.classList.add('in'));
-    return;
-  }
-
-  const io = new IntersectionObserver(entries => {
-    entries.forEach(entry => {
-      if (!entry.isIntersecting) return;
-      entry.target.classList.add('in');
-      io.unobserve(entry.target);
-      // 入场结束后清掉错峰延迟，避免影响 hover 过渡
-      window.setTimeout(() => { entry.target.style.transitionDelay = '0ms'; }, 700);
-    });
-  }, { threshold: .12, rootMargin: '0px 0px -40px 0px' });
-
-  items.forEach((el, i) => {
-    el.style.transitionDelay = Math.min(i % 12, 6) * 40 + 'ms';
-    io.observe(el);
-  });
+  root.querySelectorAll('.card, .group-head').forEach(el => el.classList.add('in'));
 }

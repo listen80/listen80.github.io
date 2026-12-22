@@ -16,8 +16,6 @@
   **Vue 大数据树组件**：面向海量数据场景优化的树组件，保障渲染性能。
 - [two-way-binding](https://listen80.github.io/two-way-binding/) <!-- 9007 done -->
   **双向绑定框架**：手写实现 Vue 式双向绑定，便于理解核心原理。
-- [JSX 魔塔](https://listen80.github.io/jsx-game-canvas/) <!-- 9008 -->
-  **Canvas 魔塔**：基于自研 JSX-on-Canvas 引擎的网页版魔塔，地图、道具与商店由静态数据驱动。
 - [Canvas 游戏引擎](https://listen80.github.io/small-canvas-game-engine/)
   **轻量 Canvas 2D 引擎**：自研节点场景树、图元、输入/音频/碰撞/对象池，ESM 单文件发布，游戏经 importmap 接入。
 - [JSX Canvas 引擎](https://listen80.github.io/jsx-canvas-engine/)
@@ -36,17 +34,22 @@
 
 <!-- 3 -->
 ## 演示
-- [personal-introduction](https://listen80.github.io/personal-introduction/)
-  **新人介绍页**：个人信息与经历展示的简历式页面。
-- [function-line](https://listen80.github.io/function-line/)
-  **毕业作品演示**：图标线路选择动画，纯静态原生 JS 页面。
 - [webssh](https://listen80.github.io/webssh/)
   **Web SSH**：通过网页发起 SSH 连接。
 - [年会抽奖](https://listen80.github.io/pokers-lottery/)
   **Node 全栈抽奖**：Vue 客户端 + Node/WebSocket 服务端，配合 xlsx 名单与奖品数据；Pages 为项目介绍页，完整功能需本地起后端。
 
 <!-- 4 -->
+## 个人
+- [personal-introduction](https://listen80.github.io/personal-introduction/)
+  **新人介绍页**：个人信息与经历展示的简历式页面。
+- [function-line](https://listen80.github.io/function-line/)
+  **毕业作品演示**：图标线路选择动画，纯静态原生 JS 页面。
+
+<!-- 5 -->
 ## 游戏
+- [JSX 魔塔](https://listen80.github.io/jsx-game-canvas/) <!-- 9008 -->
+  **Canvas 魔塔**：基于自研 JSX-on-Canvas 引擎的网页版魔塔，地图、道具与商店由静态数据驱动。
 - [中国象棋](https://listen80.github.io/chinese_chess_worker/)
   **经典中国象棋**：还原传统棋类玩法，Worker 计算优化对局流畅度。
 - [国际象棋](https://listen80.github.io/chess/)
@@ -66,7 +69,7 @@
 - [超级马力欧复刻](https://listen80.github.io/mario/)
   **横版平台跳跃**：melonjs 20 + ES Module 复刻马力欧，含 12 关、敌人道具、音效与选关菜单。
 
-<!-- 5 -->
+<!-- 6 -->
 ## 工具
 - [小工具集合](https://listen80.github.io/small-tools/)
   **前端实用工具集**：文本处理、编码转换、生成器、实用计算与开发辅助等在线小工具。
