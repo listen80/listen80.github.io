@@ -48,7 +48,7 @@
 
 <!-- 5 -->
 ## 游戏
-- [JSX 魔塔](https://listen80.github.io/jsx-game-canvas/) <!-- 9008 -->
+- [JSX 魔塔](https://listen80.github.io/jsx-mota/) <!-- 9008 -->
   **Canvas 魔塔**：基于自研 JSX-on-Canvas 引擎的网页版魔塔，地图、道具与商店由静态数据驱动。
 - [中国象棋](https://listen80.github.io/chinese_chess_worker/)
   **经典中国象棋**：还原传统棋类玩法，Worker 计算优化对局流畅度。
