@@ -24,13 +24,13 @@
 <!-- 2 -->
 ## 插件
 - [my-chrome-tools](https://listen80.github.io/my-chrome-tools/)
-  **Chrome 辅助插件**：JSON 格式化、Cookie 查看与页面搜索增强。
+  **Chrome 辅助插件**：JSON 响应自动格式化、右键查看当前页 Cookie。
 - [compressed-string-loader](https://listen80.github.io/compressed-string-loader/)
   **Webpack 加载器**：压缩字符串资源，减小打包体积。
 - [webpack-uploadfiles-plugin](https://listen80.github.io/webpack-uploadfiles-plugin/)
   **Webpack 上传插件**：构建完成后自动上传产物到指定服务器。
 - [ArriveFile](https://listen80.github.io/ArriveFile/)
-  **Sublime 编辑器插件**：在 Sublime Text 中快速打开所在文件夹、复制文件名。
+  **Sublime 编辑器插件**：悬浮识别并跳转引用文件、复制文件名、打开所在文件夹。
 
 <!-- 3 -->
 ## 演示
