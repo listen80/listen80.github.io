@@ -11,7 +11,7 @@
 - [myQueryUI](https://listen80.github.io/myQuery-ui/) <!-- 9004 -->
   **UI 组件库**：基于 myQuery 封装的界面组件集合。
 - [react-easyx](https://listen80.github.io/react-easyx/) <!-- 9005 -->
-  **React 扩展工具**：为 React 开发注入便捷能力，增强开发体验。
+  **React 跨组件通信示例**：父子 props 传值、兄弟状态提升、HOC 订阅全局状态，演示各类组件间数据传递。
 - [vue-large-data-tree](https://listen80.github.io/vue-large-data-tree/) <!-- 9006 -->
   **Vue 大数据树组件**：面向海量数据场景优化的树组件，保障渲染性能。
 - [two-way-binding](https://listen80.github.io/two-way-binding/) <!-- 9007 done -->
@@ -35,7 +35,7 @@
 <!-- 3 -->
 ## 演示
 - [webssh](https://listen80.github.io/webssh/)
-  **Web SSH**：通过网页发起 SSH 连接。
+  **Web SSH**：网页发起 SSH 连接；静态 Pages 仅 README 预览，终端需本地后端运行。
 - [年会抽奖](https://listen80.github.io/pokers-lottery/)
   **Node 全栈抽奖**：Vue 客户端 + Node/WebSocket 服务端，配合 xlsx 名单与奖品数据；Pages 为项目介绍页，完整功能需本地起后端。
 
@@ -67,7 +67,7 @@
 - [我的世界](https://listen80.github.io/minecraft/)
   **Three.js 体素沙盒**：手写体素引擎，程序化地形、群系、昼夜循环与自由漫游。
 - [超级马力](https://listen80.github.io/mario/)
-  **横版平台跳跃**：melonjs 20 + ES Module 复刻马力欧，含 12 关、敌人道具、音效与选关菜单。
+  **横版平台跳跃**：melonjs 20 + ES Module 的超级马力复刻，含 12 关、敌人道具、音效与选关菜单。
 
 <!-- 6 -->
 ## 工具
