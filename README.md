@@ -66,7 +66,7 @@
   **经典俄罗斯方块**：堆叠方块消除，考验反应与布局。
 - [我的世界](https://listen80.github.io/minecraft/)
   **Three.js 体素沙盒**：手写体素引擎，程序化地形、群系、昼夜循环与自由漫游。
-- [超级马力欧复刻](https://listen80.github.io/mario/)
+- [超级马力](https://listen80.github.io/mario/)
   **横版平台跳跃**：melonjs 20 + ES Module 复刻马力欧，含 12 关、敌人道具、音效与选关菜单。
 
 <!-- 6 -->
